@@ -13,6 +13,49 @@
             color: #333;
         }
 
+    .back-home-container {
+        display: flex;
+        justify-content: center;
+        margin: 50px 0;
+    }
+
+    .back-home-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+
+        background: linear-gradient(135deg, #0077b6, #023e8a);
+        color: #ffffff;
+
+        text-decoration: none;
+        font-family: Arial, sans-serif;
+        font-size: 16px;
+        font-weight: bold;
+
+        padding: 15px 30px;
+        border-radius: 12px;
+
+        border: 2px solid transparent;
+        box-shadow: 0 5px 15px rgba(2, 62, 138, 0.25);
+
+        transition: all 0.3s ease;
+    }
+
+    .back-home-btn:hover {
+        background: #ffffff;
+        color: #023e8a;
+        border: 2px solid #023e8a;
+
+        transform: translateY(-5px);
+
+        box-shadow: 0 8px 20px rgba(2, 62, 138, 0.3);
+    }
+
+    .back-home-btn:active {
+        transform: scale(0.95);
+    }
+
+
         header {
             background-color: #e99ab8;
             color: white;
@@ -87,6 +130,29 @@
             padding: 15px;
             margin-top: 30px;
         }
+        /* BACK TO HOME */
+
+.back-home {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.back-home a {
+    display: inline-block;
+    background:pink;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.back-home a:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+
     </style>
 </head>
 
@@ -104,10 +170,10 @@
     <a href="#code">C Source Code</a>
 </nav>
 
-<section id="profile" class="profile">
+<section id="c:\Users\ADMIN\Desktop\Ryan_Baculio\PIT_Group1\castro.jpeg" class="profile">
     <h2>Student Profile</h2>
 
-    <img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/764884672_122167980572979808_3595846642232400151_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeE-XeG4nhciLWciYZKCuj-WVZvpZEisOzlVm-lkSKw7OevTZm7d9X9RTJjlUNjypJZX-TWWsbiP8jVaT8ISquPX&_nc_ohc=aMNKf2HbEDYQ7kNvwGwS5vz&_nc_oc=AdposJv0ehwEtVU9TedRmR-VTVdOVB2oGzxFBcF2V4Lv2V2AvxTnUbu5jZ0ypmJqyYE&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=SDV-n4DTorUEqGdSzeFR2A&_nc_ss=7b3a8&oh=00_AQWqhu8BXD2VmZINxbLOrqfOsr3OjN4YBugL_dtNh4vXrA&oe=6B296D3D"
+    <img src="c:\Users\ADMIN\Desktop\Ryan_Baculio\PIT_Group1\castro.jpeg"
      alt="My Profile Picture"
      width="200">
 
@@ -208,6 +274,9 @@ int main() {
 <footer>
     <p>IT 112 – Computer Programming 1</p>
     <p>My Individual Profile Website © 2026</p>
+   <div class="back-home">
+    <a href="c:\Users\ADMIN\Desktop\Ryan_Baculio\IT112.html">← Back to Home</a>
+</div>
 </footer>
 
 </body>

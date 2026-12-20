@@ -177,13 +177,11 @@
 
 <body>
 
-    <!-- HEADER -->
     <header>
         <h1>IT 112 - COMPUTER PROGRAMMING 1</h1>
         <p>Individual Student Profile Website</p>
     </header>
 
-    <!-- NAVIGATION -->
     <nav>
         <a href="#profile">Profile</a>
         <a href="#problem">Problem</a>
@@ -193,7 +191,6 @@
 
     <div class="container">
 
-        <!-- STUDENT PROFILE -->
         <section class="card profile" id="profile">
             <h2>Student Profile</h2>
 
@@ -205,7 +202,6 @@
             <p><strong>Course:</strong> BSIT (BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY) </p>
         </section>
 
-        <!-- ASSIGNED PROBLEM -->
         <section class="card" id="problem">
             <h2>Assigned Situation Problem</h2>
 
@@ -219,7 +215,6 @@
             </div>
         </section>
 
-        <!-- C SOURCE CODE -->
         <section class="card" id="code">
             <h2>C Source Code</h2>
 
@@ -283,61 +278,18 @@ int main() {
 }</code></pre>
         </section>
 
-        <!-- PROGRAM OUTPUT -->
-        <section class="card output" id="output">
-            <h2>Program Output</h2>
 
-            <p>
-                Below is the screenshot of the actual
-                execution of my C program.
-            </p>
+<section class="card output" id="output">
+    <h2>Program Output</h2>
 
-            <img src="output.png"
-                 alt="Screenshot of C program output">
-int main() {
-    float sales[10];
-    float total = 0, average;
-    float highest, lowest;
-    int count = 0;
+    <img src="c:\Users\ADMIN\Desktop\DEGAMO_MERRY CHRIS\PIT_Group1\degamo.jpg"
+         alt="Screenshot of C program output">
 
-    printf("GASOLINE STATION SALES\n");
+    <p class="note">
+        Screenshot of the C program execution and results.
+    </p>
+</section>
 
-    // Input 10 transactions
-    for(int i = 0; i &lt; 10; i++) {
-        printf("Enter liters for transaction %d: ", i + 1);
-        scanf("%f", &amp;sales[i]);
-
-        total += sales[i];
-
-        // Find highest and lowest
-        if(i == 0) {
-            highest = sales[i];
-            lowest = sales[i];
-        } else {
-            if(sales[i] &gt; highest) {
-                highest = sales[i];
-            }
-
-            if(sales[i] &lt; lowest) {
-                lowest = sales[i];
-            }
-        }
-
-        // Count transaction
-            <p class="note">
-                Replace this image with your actual program
-                output screenshot.
-            </p>
-        </section>
-
-        <!-- BACK TO TOP -->
-        <div style="text-align:center;">
-            <a href="#profile" class="back">Back to Top ↑</a>
-        </div>
-
-    </div>
-
-    <!-- FOOTER -->
     <footer>
         <p>© 2026 IT 112 - Computer Programming 1</p>
         <p>Individual Student Profile Website</p>

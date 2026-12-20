@@ -1,0 +1,347 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT 112 | Student Profile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #123b69;
+            color: white;
+            padding: 25px 8%;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 28px;
+        }
+
+        header p {
+            margin-top: 5px;
+            color: #dbeafe;
+        }
+
+        nav {
+            background: #0b2948;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+        }
+
+        h2 {
+            color: #123b69;
+            margin-bottom: 18px;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 10px;
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #dbeafe;
+            margin-bottom: 15px;
+        }
+
+        .profile h3 {
+            font-size: 24px;
+            color: #123b69;
+        }
+
+        .profile p {
+            color: #64748b;
+            margin: 5px;
+        }
+
+        .problem {
+            background: #eff6ff;
+            padding: 20px;
+            border-left: 5px solid #2563eb;
+            border-radius: 6px;
+        }
+
+        pre {
+            background: #111827;
+            color: #e5e7eb;
+            padding: 22px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+        .output {
+            text-align: center;
+        }
+
+        .output img {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 8px;
+            border: 2px solid #cbd5e1;
+            margin-top: 10px;
+        }
+
+        .note {
+            color: #64748b;
+            font-size: 14px;
+            margin-top: 12px;
+        }
+
+        .back {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .back:hover {
+            background: #123b69;
+        }
+
+        footer {
+            background: #0b2948;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>IT 112 - COMPUTER PROGRAMMING 1</h1>
+        <p>Individual Student Profile Website</p>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#problem">Problem</a>
+        <a href="#code">Source Code</a>
+        <a href="#output">Output</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- STUDENT PROFILE -->
+        <section class="card profile" id="profile">
+            <h2>Student Profile</h2>
+
+            <img src="merry chris.jpg" alt="Student Profile Picture">
+
+            <h3>Merry Chris L. Degamo</h3>
+            <p><strong>Student ID</strong>:</strong> 2026306621</p>
+            <p><strong>Section:</strong> BSIT 1A</p>
+            <p><strong>Course:</strong> BSIT (BACHELOR OF SCIENCE IN INFORMATION TECHNOLOGY) </p>
+        </section>
+
+        <!-- ASSIGNED PROBLEM -->
+        <section class="card" id="problem">
+            <h2>Assigned Situation Problem</h2>
+
+            <div class="problem">
+                <p>
+                    A gasoline station records the fuel sales for
+                    10 transactions. Create a program that analyzes
+                    the sales and counts how many transactions
+                    reached 50 liters or above.
+                </p>
+            </div>
+        </section>
+
+        <!-- C SOURCE CODE -->
+        <section class="card" id="code">
+            <h2>C Source Code</h2>
+
+            <pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+    float sales[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    printf("GASOLINE STATION SALES\n");
+
+    // Input 10 transactions
+    for(int i = 0; i &lt; 10; i++) {
+        printf("Enter liters for transaction %d: ", i + 1);
+        scanf("%f", &amp;sales[i]);
+
+        total += sales[i];
+
+        // Find highest and lowest
+        if(i == 0) {
+            highest = sales[i];
+            lowest = sales[i];
+        } else {
+            if(sales[i] &gt; highest) {
+                highest = sales[i];
+            }
+
+            if(sales[i] &lt; lowest) {
+                lowest = sales[i];
+            }
+        }
+
+        // Count transactions reaching 50 liters
+        if(sales[i] &gt;= 50) {
+            count++;
+        } else {
+            count += 0;
+        }
+    }
+
+    average = total / 10;
+
+    // Display results
+    printf("\n--- SALES SUMMARY ---\n");
+
+    for(int i = 0; i &lt; 10; i++) {
+        printf("Transaction %d: %.2f liters\n",
+               i + 1, sales[i]);
+    }
+
+    printf("\nTotal Sales: %.2f liters\n", total);
+    printf("Average Sales: %.2f liters\n", average);
+    printf("Highest Sales: %.2f liters\n", highest);
+    printf("Lowest Sales: %.2f liters\n", lowest);
+    printf("Transactions with 50 liters or above: %d\n",
+           count);
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <!-- PROGRAM OUTPUT -->
+        <section class="card output" id="output">
+            <h2>Program Output</h2>
+
+            <p>
+                Below is the screenshot of the actual
+                execution of my C program.
+            </p>
+
+            <img src="output.png"
+                 alt="Screenshot of C program output">
+int main() {
+    float sales[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+
+    printf("GASOLINE STATION SALES\n");
+
+    // Input 10 transactions
+    for(int i = 0; i &lt; 10; i++) {
+        printf("Enter liters for transaction %d: ", i + 1);
+        scanf("%f", &amp;sales[i]);
+
+        total += sales[i];
+
+        // Find highest and lowest
+        if(i == 0) {
+            highest = sales[i];
+            lowest = sales[i];
+        } else {
+            if(sales[i] &gt; highest) {
+                highest = sales[i];
+            }
+
+            if(sales[i] &lt; lowest) {
+                lowest = sales[i];
+            }
+        }
+
+        // Count transaction
+            <p class="note">
+                Replace this image with your actual program
+                output screenshot.
+            </p>
+        </section>
+
+        <!-- BACK TO TOP -->
+        <div style="text-align:center;">
+            <a href="#profile" class="back">Back to Top ↑</a>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 IT 112 - Computer Programming 1</p>
+        <p>Individual Student Profile Website</p>
+    </footer>
+
+</body>
+</html>

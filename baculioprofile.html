@@ -1,0 +1,312 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT 112 | Volleyball Score Analyzer</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #153b50;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 30px;
+        }
+
+        nav {
+            background: #20566f;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd166;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: 30px auto;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #153b50;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ffd166;
+            padding-bottom: 8px;
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #20566f;
+            margin-bottom: 15px;
+        }
+
+        .profile p {
+            margin: 8px 0;
+        }
+
+        .problem {
+            background: #eaf5fa;
+            padding: 20px;
+            border-left: 5px solid #20566f;
+            border-radius: 5px;
+        }
+
+        pre {
+            background: #1e293b;
+            color: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        .output {
+            background: #f1f5f9;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .output h3 {
+            color: #20566f;
+            margin-bottom: 10px;
+        }
+
+        .output img {
+            width: 100%;
+            max-width: 700px;
+            display: block;
+            margin: 15px auto;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .back {
+            display: inline-block;
+            background: #20566f;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        .back:hover {
+            background: #153b50;
+        }
+
+        footer {
+            background: #153b50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px;
+                font-size: 13px;
+            }
+
+            header h1 {
+                font-size: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>IT112 PROFILE</h1>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Individual Profile Website</p>
+    </header>
+
+    <nav>
+        <a href="#profile">Profile</a>
+        <a href="#problem">Problem</a>
+        <a href="#code">C Source Code</a>
+        <a href="#output">Program Output</a>
+        <a href="group.html">Group Website</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- STUDENT PROFILE -->
+        <section id="profile" class="profile">
+            <h2>Student Profile</h2>
+
+            <img src="baculio.jpg" alt="Student Profile Picture">
+
+            <h3>Ryan Baculio</h3>
+
+            <p><strong>Student ID:</strong>2026307476</p>
+            <p><strong>Section:</strong>BSIT-1A</BSIT-1A></p>
+            <p><strong>Course:</strong> IT112 – Computer Programming 1</p>
+        </section>
+
+        <!-- ASSIGNED PROBLEM -->
+        <section id="problem">
+            <h2>Assigned Situation Problem</h2>
+
+            <div class="problem">
+                <p>
+                    A coach records the points scored by 10 volleyball
+                    players. Create a program that analyzes the scores
+                    and counts how many players scored 15 or above.
+                </p>
+
+                
+        </section>
+
+        <!-- C SOURCE CODE -->
+        <section id="code">
+            <h2>C Source Code</h2>
+
+            <p>
+                This C program uses an array, loops, and if-else
+                statements to analyze the scores of 10 volleyball players.
+            </p>
+
+            <br>
+
+<pre><code>#include &lt;stdio.h&gt;
+
+int main() {
+
+    int score[10];
+    int total = 0;
+    float average;
+    int highest, lowest;
+    int count = 0;
+    int i;
+
+    printf("VOLLEYBALL SCORE ANALYZER\n");
+
+    // Input scores of 10 players
+    for (i = 0; i &lt; 10; i++) {
+
+        printf("Enter score of Player %d: ", i + 1);
+        scanf("%d", &amp;score[i]);
+
+        total = total + score[i];
+
+        // Check highest and lowest scores
+        if (i == 0) {
+            highest = score[i];
+            lowest = score[i];
+        }
+        else {
+            if (score[i] &gt; highest) {
+                highest = score[i];
+            }
+
+            if (score[i] &lt; lowest) {
+                lowest = score[i];
+            }
+        }
+
+        // Count scores of 15 or above
+        if (score[i] &gt;= 15) {
+            count++;
+        }
+        else {
+            count = count;
+        }
+    }
+
+    // Calculate average
+    average = total / 10.0;
+
+    // Display results
+    printf("\n--- SCORE RESULTS ---\n");
+
+    printf("\nAll Player Scores:\n");
+
+    for (i = 0; i &lt; 10; i++) {
+        printf("Player %d: %d\n", i + 1, score[i]);
+    }
+
+    printf("\nTotal Score: %d\n", total);
+    printf("Average Score: %.2f\n", average);
+    printf("Highest Score: %d\n", highest);
+    printf("Lowest Score: %d\n", lowest);
+
+    printf("Players who scored 15 or above: %d\n", count);
+
+    return 0;
+}</code></pre>
+        </section>
+
+        <!-- PROGRAM OUTPUT -->
+        <section id="output">
+            <h2>Program Output</h2>
+
+            <div class="output">
+
+                <h3>Output Screenshot</h3>
+
+                <img src="ryan.png"
+                     alt="Volleyball Score Analyzer Program Output">
+
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Volleyball Score Analyzer | Individual Website</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

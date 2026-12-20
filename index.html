@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIT Group 1 | BSIT-1A</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f5f9;
+            color: #1e293b;
+        }
+
+        header {
+            background: linear-gradient(135deg, #123b69, #2563a6);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            font-size: 24px;
+        }
+
+        header p {
+            margin-top: 8px;
+            color: #dbeafe;
+        }
+
+        nav {
+            background: #0b2948;
+            padding: 16px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .intro {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .intro h2 {
+            color: #123b69;
+            font-size: 28px;
+            margin-bottom: 12px;
+        }
+
+        .intro p {
+            color: #64748b;
+        }
+
+        /* MEMBERS */
+
+        .members {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .member-card {
+            background: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .member-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .member-card img {
+            width: 145px;
+            height: 145px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #dbeafe;
+            margin-bottom: 15px;
+        }
+
+        .member-card h3 {
+            color: #123b69;
+            margin-bottom: 8px;
+        }
+
+        .member-card p {
+            color: #64748b;
+            font-size: 14px;
+            margin: 6px 0;
+        }
+
+        /* SUBJECT CARDS */
+
+        .subjects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        .subject-card {
+            background: white;
+            padding: 35px 25px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .subject-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .subject-card h3 {
+            color: #123b69;
+            font-size: 25px;
+            margin-bottom: 12px;
+        }
+
+        .subject-card p {
+            color: #64748b;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+
+        .subject-label {
+            display: inline-block;
+            background: #dbeafe;
+            color: #123b69;
+            padding: 7px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        /* BUTTONS */
+
+        .view-btn {
+            display: inline-block;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            padding: 11px 23px;
+            border-radius: 7px;
+            margin-top: 15px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .view-btn:hover {
+            background: #123b69;
+        }
+
+        /* ABOUT */
+
+        .about {
+            background: white;
+            padding: 30px;
+            margin-top: 45px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+        }
+
+        .about h2 {
+            color: #123b69;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            line-height: 1.8;
+            color: #475569;
+        }
+
+        footer {
+            background: #0b2948;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+        footer p {
+            margin: 5px;
+        }
+
+        @media(max-width: 600px) {
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <h1>PIT GROUP 1</h1>
+        <h2>BSIT-1A | GROUP WEBSITE</h2>
+        <p>IT 111 – Introduction to Computing</p>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>Welcome to Our Group Website!</p>
+    </header>
+
+    <!-- NAVIGATION -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#members">Members</a>
+        <a href="#it111">IT 111</a>
+        <a href="#it112">IT 112</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <main id="home" class="container">
+
+        <!-- GROUP MEMBERS -->
+
+        <section id="members">
+
+            <div class="intro">
+                <h2>MEET OUR GROUP MEMBERS</h2>
+                <p>
+                    Explore the individual profile websites
+                    of each member of PIT Group 1.
+                </p>
+            </div>
+
+            <div class="members">
+
+                <div class="member-card">
+                    <h3>Ryan Baculio</h3>
+                    <p>Student ID: 2026307476</p>
+                    <p>Section: BSIT-1A</p>
+
+                    <a href="baculioprofile.html" class="view-btn">
+                        View Profile
+                    </a>
+                </div>
+
+
+                <div class="member-card">
+
+                    <h3>Clairol Jane S. Castro</h3>
+                    <p>Student ID: 2026306715</p>
+                    <p>Section: BSIT-1A</p>
+
+                    <a href="castroprofile.html" class="view-btn">
+                        View Profile
+                    </a>
+                </div>
+
+
+                <div class="member-card">
+
+                    <h3>Merry Chris L. Degamo</h3>
+                    <p>Student ID: 2026306621</p>
+                    <p>Section: BSIT-1A</p>
+
+                    <a href="degamoprofile.html" class="view-btn">
+                        View Profile
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <section style="margin-top: 60px;">
+
+            <div class="intro">
+                <h2>OUR SUBJECT WEBSITES</h2>
+                <p>
+                    Select a subject to explore our group projects
+                    and activities.
+                </p>
+            </div>
+
+            <div class="subjects">
+
+
+                <div class="subject-card" id="it111">
+
+                    <span class="subject-label">IT 111</span>
+
+                    <h3>Introduction to Computing</h3>
+
+                    <p>
+                        Explore our IT111 project about SDG 14 –
+                        Life Below Water, marine pollution in the
+                        Coastal Waters of Canubay, and Student
+                        Worksheets 1–7.
+                    </p>
+
+                    <a href="c:\Users\ADMIN\Desktop\Ryan_Baculio\PIT_Group1\it111.html" class="view-btn">
+                        Visit IT 111 Website
+                    </a>
+
+                </div>
+
+
+                <div class="subject-card" id="it112">
+
+                    <span class="subject-label">IT 112</span>
+
+                    <h3>Computer Programming 1</h3>
+
+                    <p>
+                        Explore our IT112 group website containing
+                        individual student profiles, C programming
+                        activities, and website development projects.
+                    </p>
+
+                    <a href="c:\Users\ADMIN\Desktop\Ryan_Baculio\PIT_Group1\IT112.html" class="view-btn">
+                        Visit IT 112 Website
+                    </a>
+
+                </div>
+
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <p><strong>PIT GROUP 1 | BSIT-1A</strong></p>
+        <p>IT 111 – Introduction to Computing</p>
+        <p>IT 112 – Computer Programming 1</p>
+        <p>&copy; 2026 All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

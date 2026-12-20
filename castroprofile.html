@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My IT112 Profile Website</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #fff0f5;
+            color: #333;
+        }
+
+        header {
+            background-color: #e99ab8;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        nav {
+            background-color: #d879a0;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffe4ec;
+        }
+
+        section {
+            background-color: white;
+            margin: 25px auto;
+            padding: 25px;
+            width: 85%;
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 3px 8px #e5c5d1;
+        }
+
+        h2 {
+            color: #d45c8a;
+        }
+
+        .profile {
+            text-align: center;
+        }
+
+        .profile img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #e99ab8;
+        }
+
+        pre {
+            background-color: #282c34;
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            overflow-x: auto;
+            font-size: 13px;
+            line-height: 1.5;
+        }
+        .output img {
+            width: 100%;
+            max-width: 700px;
+            border-radius: 8px;
+            border: 2px solid #cbd5e1;
+            margin-top: 10px;
+        }
+
+        footer {
+            background-color: #e99ab8;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Individual Profile Website</h1>
+    <p>IT 112 – Computer Programming 1</p>
+    <p>Website Development and Programming</p>
+</header>
+
+<nav>
+    <a href="#profile">Profile</a>
+    <a href="#problem">Situation Problem</a>
+    <a href="#code">C Source Code</a>
+</nav>
+
+<section id="profile" class="profile">
+    <h2>Student Profile</h2>
+
+    <img src="https://scontent.fceb2-2.fna.fbcdn.net/v/t39.30808-6/764884672_122167980572979808_3595846642232400151_n.jpg?stp=dst-jpg_tt6&cstp=mx960x960&ctp=s960x960&_nc_cat=108&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeE-XeG4nhciLWciYZKCuj-WVZvpZEisOzlVm-lkSKw7OevTZm7d9X9RTJjlUNjypJZX-TWWsbiP8jVaT8ISquPX&_nc_ohc=aMNKf2HbEDYQ7kNvwGwS5vz&_nc_oc=AdposJv0ehwEtVU9TedRmR-VTVdOVB2oGzxFBcF2V4Lv2V2AvxTnUbu5jZ0ypmJqyYE&_nc_zt=23&_nc_ht=scontent.fceb2-2.fna&_nc_gid=SDV-n4DTorUEqGdSzeFR2A&_nc_ss=7b3a8&oh=00_AQWqhu8BXD2VmZINxbLOrqfOsr3OjN4YBugL_dtNh4vXrA&oe=6B296D3D"
+     alt="My Profile Picture"
+     width="200">
+
+    <h3>Full Name: Clairol Jane S. Castro </h3>
+    <p>Student ID: 2026306715 </p>
+    <p>Section: BSIT-1A</p>
+    
+</section>
+
+<section id="problem">
+    <h2>Assigned Situation Problem</h2>
+
+    <p>
+        A technician records the download speeds of 10 internet
+        connections. Create a program that analyzes the speeds
+        and counts how many connections reached 50 Mbps or above.
+    </p>
+</section>
+
+<section id="code">
+    <h2>C Source Code</h2>
+
+<pre>
+#include &lt;stdio.h&gt;
+
+int main() {
+
+    float speed[10];
+    float total = 0, average;
+    float highest, lowest;
+    int count = 0;
+    int i;
+
+    printf("INTERNET SPEED ANALYZER\n");
+
+    // Input 10 download speeds
+    for (i = 0; i < 10; i++) {
+        printf("Enter speed of connection %d: ", i + 1);
+        scanf("%f", &speed[i]);
+
+        total = total + speed[i];
+    }
+
+    // Calculate average
+    average = total / 10;
+
+    // Initialize highest and lowest
+    highest = speed[0];
+    lowest = speed[0];
+
+    // Analyze the speeds
+    for (i = 0; i < 10; i++) {
+
+        if (speed[i] > highest) {
+            highest = speed[i];
+        }
+
+        if (speed[i] < lowest) {
+            lowest = speed[i];
+        }
+
+        if (speed[i] >= 50) {
+            count++;
+        } else {
+            count = count;
+        }
+    }
+
+    // Display results
+    printf("\n--- RESULTS ---\n");
+
+    printf("Download Speeds: ");
+
+    for (i = 0; i < 10; i++) {
+        printf("%.2f ", speed[i]);
+    }
+
+    printf("\nTotal: %.2f Mbps", total);
+    printf("\nAverage: %.2f Mbps", average);
+    printf("\nHighest Speed: %.2f Mbps", highest);
+    printf("\nLowest Speed: %.2f Mbps", lowest);
+    printf("\nConnections with 50 Mbps or above: %d\n", count);
+
+    return 0;
+}
+</pre>
+</section>
+<section class="card output" id="output">
+    <h2>Program Output</h2>
+
+    <img src="c:\Users\ADMIN\Desktop\Castro_Clairol\PIT_Group1\castro.jpg"
+         alt="Screenshot of C program output">
+
+    <p class="note">
+        Screenshot of the C program execution and results.
+    </p>
+</section>
+<footer>
+    <p>IT 112 – Computer Programming 1</p>
+    <p>My Individual Profile Website © 2026</p>
+</footer>
+
+</body>
+</html>
